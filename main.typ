@@ -1,5 +1,5 @@
 #let configuration = yaml("configuration.yaml")
-#import "../lib.typ": *
+#import "./lib.typ": *
 // Page settings
 #set page(margin: (left: 1.5cm, right: 1.5cm,top: 2cm, bottom: 2cm))
 #set text(size: 9pt)
